@@ -1,0 +1,130 @@
+export type SkillGroup = {
+  id: string;
+  title: string;
+  blurb: string;
+  skills: string[];
+  span: "wide" | "half" | "third";
+};
+
+export const skillGroups: SkillGroup[] = [
+  {
+    id: "backend",
+    title: "Backend Development",
+    blurb: "Services, APIs, and the logic that holds them together.",
+    skills: [
+      "Python",
+      "FastAPI",
+      "Django",
+      "Django REST Framework",
+      "Flask",
+      "REST APIs",
+      "ORM",
+      "Celery",
+      "Microservices",
+      "SQLAlchemy",
+    ],
+    span: "wide",
+  },
+  {
+    id: "ai",
+    title: "AI / ML / Generative AI",
+    blurb: "Applied intelligence, from embeddings to grounded generation.",
+    skills: [
+      "LangChain",
+      "LangGraph",
+      "RAG",
+      "LLM Integration",
+      "Embeddings",
+      "Semantic Search",
+      "NLP",
+      "Scikit-learn",
+      "TensorFlow",
+      "PyTorch",
+      "Keras",
+      "BERT",
+      "Word2Vec",
+    ],
+    span: "wide",
+  },
+  {
+    id: "databases",
+    title: "Databases & Search",
+    blurb: "Storage engines, caching layers, and retrieval systems.",
+    skills: ["PostgreSQL", "MySQL", "MongoDB", "Redis", "Elasticsearch"],
+    span: "half",
+  },
+  {
+    id: "frontend",
+    title: "Frontend Development",
+    blurb: "Interfaces that make complex systems feel effortless.",
+    skills: [
+      "React.js",
+      "Next.js",
+      "TypeScript",
+      "JavaScript",
+      "HTML",
+      "CSS",
+      "Tailwind CSS",
+      "Angular",
+    ],
+    span: "half",
+  },
+  {
+    id: "devops",
+    title: "DevOps & Infrastructure",
+    blurb: "Shipping, running, and observing software in production.",
+    skills: [
+      "Docker",
+      "Docker Compose",
+      "AWS",
+      "EC2",
+      "S3",
+      "Lambda",
+      "Linux",
+      "Nginx",
+      "CI/CD",
+      "Git",
+      "GitHub",
+    ],
+    span: "wide",
+  },
+  {
+    id: "data",
+    title: "Data Processing",
+    blurb: "Turning raw datasets into decisions and signals.",
+    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Plotly"],
+    span: "half",
+  },
+  {
+    id: "testing",
+    title: "Testing & Performance",
+    blurb: "Confidence through automated verification and load.",
+    skills: [
+      "Selenium",
+      "Locust",
+      "API Testing",
+      "Performance Testing",
+      "Test Case Design",
+      "Automation",
+    ],
+    span: "half",
+  },
+];
+
+export const marqueeSkills = [
+  "Python",
+  "FastAPI",
+  "Django",
+  "PostgreSQL",
+  "Redis",
+  "Kafka",
+  "Elasticsearch",
+  "React",
+  "Next.js",
+  "LangChain",
+  "RAG",
+  "Docker",
+  "AWS",
+  "Semantic Search",
+  "NLP",
+];
