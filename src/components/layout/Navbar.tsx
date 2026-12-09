@@ -63,11 +63,11 @@ export function Navbar() {
               <span className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-white/40 to-transparent" />
               SK
             </span>
-            <span className="hidden min-w-0 sm:block">
-              <span className="block truncate text-[0.78rem] font-semibold leading-tight tracking-[-0.01em] text-cream">
+            <span className="min-w-0">
+              <span className="block max-w-[7.5rem] truncate text-[0.78rem] font-semibold leading-tight tracking-[-0.01em] text-cream sm:max-w-none">
                 {profile.name}
               </span>
-              <span className="mt-0.5 block font-mono text-[0.52rem] uppercase tracking-[0.16em] text-muted/80">
+              <span className="mt-0.5 hidden font-mono text-[0.52rem] uppercase tracking-[0.16em] text-muted/80 sm:block">
                 Backend · AI Engineering
               </span>
             </span>
