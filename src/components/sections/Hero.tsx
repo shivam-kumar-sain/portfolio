@@ -3,6 +3,7 @@ import {
   ArrowUpRight,
   Building2,
   Clock,
+  FileText,
   Layers,
   MapPin,
   Server,
@@ -86,8 +87,16 @@ export function Hero() {
                   Explore My Work
                   <ArrowDownRight aria-hidden="true" className="h-4 w-4" />
                 </a>
-                <Link to={profile.resumeRoute} className="btn btn-secondary">
+                <a
+                  href={profile.resumeFile}
+                  download={profile.resumeFileName}
+                  className="btn btn-secondary"
+                >
                   Download Resume
+                </a>
+                <Link to={profile.resumeRoute} className="btn btn-ghost">
+                  <FileText aria-hidden="true" className="h-3.5 w-3.5" />
+                  View Resume
                 </Link>
                 <a href="#contact" className="btn btn-ghost group">
                   Let&apos;s Connect

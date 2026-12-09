@@ -44,16 +44,16 @@ export function ResumePage() {
         </Link>
         <div className="flex items-center gap-2">
           <span className="hidden font-mono text-[0.48rem] uppercase tracking-[0.1em] text-muted/35 sm:inline">
-            Print-ready · save as PDF
+            PDF download · print-ready page
           </span>
-          <button
-            type="button"
-            onClick={() => window.print()}
+          <a
+            href={profile.resumeFile}
+            download={profile.resumeFileName}
             className="btn btn-primary px-4 py-2 text-[0.7rem]"
           >
             <Download aria-hidden="true" className="h-3.5 w-3.5" />
             Download PDF
-          </button>
+          </a>
         </div>
       </div>
 
@@ -201,7 +201,7 @@ export function ResumePage() {
       </article>
 
       <p className="no-print mx-auto mt-4 max-w-[54rem] text-center font-mono text-[0.48rem] uppercase tracking-[0.08em] text-muted/25">
-        Tip: in the print dialog choose “Save as PDF” for a clean digital copy
+        Tip: download the PDF for applications, or use this print-ready page for a physical copy
       </p>
     </div>
   );

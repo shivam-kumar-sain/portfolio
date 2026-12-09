@@ -1,5 +1,5 @@
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
-import { Download, Menu, X } from "lucide-react";
+import { Download, FileText, Menu, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { navItems, profile } from "@/config/profile";
@@ -114,7 +114,7 @@ export function Navbar() {
               to={profile.resumeRoute}
               className="hidden h-9 items-center gap-1.5 rounded-full border border-gold/25 bg-gold/[0.08] px-4 text-[0.72rem] font-semibold text-gold transition-colors duration-300 hover:border-gold/45 hover:bg-gold/[0.13] sm:inline-flex"
             >
-              <Download aria-hidden="true" className="h-3.5 w-3.5" />
+              <FileText aria-hidden="true" className="h-3.5 w-3.5" />
               Resume
             </Link>
             <button
@@ -168,15 +168,24 @@ export function Navbar() {
                   ))}
                 </ul>
               </nav>
-              <div className="mt-2 border-t border-white/[0.07] p-2">
+              <div className="mt-2 grid gap-2 border-t border-white/[0.07] p-2">
                 <Link
                   to={profile.resumeRoute}
+                  onClick={() => setOpen(false)}
+                  className="btn btn-secondary h-11 w-full text-xs"
+                >
+                  <FileText aria-hidden="true" className="h-4 w-4" />
+                  View Resume
+                </Link>
+                <a
+                  href={profile.resumeFile}
+                  download={profile.resumeFileName}
                   onClick={() => setOpen(false)}
                   className="btn btn-primary h-11 w-full text-xs"
                 >
                   <Download aria-hidden="true" className="h-4 w-4" />
-                  Download Resume
-                </Link>
+                  Download PDF
+                </a>
               </div>
             </motion.div>
           ) : null}

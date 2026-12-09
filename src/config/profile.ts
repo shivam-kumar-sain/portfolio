@@ -35,6 +35,8 @@ export const profile = {
   organizationContext: "Ministry of Education, Government of India",
   currentTitle: "Software Engineer",
   resumeRoute: "/resume",
+  resumeFile: "/Shivam-Kumar-Resume.pdf",
+  resumeFileName: "Shivam-Kumar-Resume.pdf",
   heroTitle: ["Engineering Scalable Systems.", "Building Intelligent Experiences."],
   heroSubtitle:
     "Hi, I'm Shivam Kumar — a Python Full Stack Developer and AI Engineer passionate about backend architecture, distributed systems, and intelligent software solutions.",
